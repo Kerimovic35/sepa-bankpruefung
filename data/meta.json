@@ -13,8 +13,8 @@
       "datei": "blz_pl.csv",
       "quelle": "https://ewib.nbp.pl/plewibnra?dokNazwa=plewibnra.txt",
       "eintraege": 2992,
-      "sha256": "00d15bd0397ebbbf9fa6eae4cee9a40ba9ab137f5d4101e0cda39a54dba823f5",
-      "geaendert_am": "2026-11-27T15:21:15+00:00"
+      "sha256": "95052be13ef95086362cbac23c6f02e707f36f2967b6f3f0b95d82bc16680e99",
+      "geaendert_am": "2026-12-05T14:32:39+00:00"
     },
     "sdd_core": {
       "bezeichnung": "EPC-Register SDD Core",
@@ -33,5 +33,5 @@
       "geaendert_am": "2026-11-25T08:09:21+00:00"
     }
   },
-  "zuletzt_geaendert": "2026-11-27T15:21:15+00:00"
+  "zuletzt_geaendert": "2026-12-05T14:32:39+00:00"
 }

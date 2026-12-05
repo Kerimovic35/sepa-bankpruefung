@@ -1879,11 +1879,11 @@ numer_rozliczeniowy;bic;name
 27300000;PCBCPLPWXXX;China Construction Bank (Europe) S.A. (Spółka Akcyjna) Oddział w Polsce
 27900008;RCBWPLPWXXX;Raiffeisen Bank International AG (Spółka Akcyjna) Oddział w Polsce
 28700003;NOSJPLPPXXX;Bank Nowy Spółka Akcyjna
-29100006;BMPBPLPPXXX;UniCredit S.A. Spółka Akcyjna Oddział w Polsce
-29100019;BMPBPLPPXXX;UniCredit S.A. Spółka Akcyjna Oddział w Polsce
-29100022;BMPBPLPPXXX;UniCredit S.A. Spółka Akcyjna Oddział w Polsce
-29100035;BMPBPLP2XXX;UniCredit S.A. Spółka Akcyjna Oddział w Polsce
-29100048;BMPBPLPPXXX;UniCredit S.A. Spółka Akcyjna Oddział w Polsce
+29100006;BMPBPLPPXXX;UniCredit S.p.A. Spółka Akcyjna II Oddział w Polsce
+29100019;BMPBPLPPXXX;UniCredit S.p.A. Spółka Akcyjna II Oddział w Polsce
+29100022;BMPBPLPPXXX;UniCredit S.p.A. Spółka Akcyjna II Oddział w Polsce
+29100035;BMPBPLP2XXX;UniCredit S.p.A. Spółka Akcyjna II Oddział w Polsce
+29100048;BMPBPLPPXXX;UniCredit S.p.A. Spółka Akcyjna II Oddział w Polsce
 29300002;GBGCPLPKXXX;VeloBank Spółka Akcyjna
 29500008;KOEXPLPPXXX;KEB Hana Bank (D) AG Spółka Akcyjna Oddział w Polsce
 29700004;IBKOPLPWXXX;IBK Bank Polska Spółka Akcyjna
@@ -1908,7 +1908,7 @@ numer_rozliczeniowy;bic;name
 70790001;SKOKPLPWXXX;Krakowska Spółdzielcza Kasa Oszczędnościowo-Kredytowa w Krakowie
 70890004;SKOKPLPWXXX;Spółdzielcza Kasa Oszczędnościowo-Kredytowa ?Szopienice? w Katowicach
 70990007;SKOKPLPWXXX;"Spółdzielcza Kasa Oszczędnościowo-Kredytowa ""Świdnik"""
-71150008;SKOKPLPWXXX;Spółdzielcza Kasa Oszczędnościowo-Kredytowa ?Centrum?
+71150008;SKOKPLPWXXX;"Spółdzielcza Kasa Oszczędnościowo-Kredytowa ""Centrum"""
 71180005;SKOKPLPWXXX;Spółdzielcza Kasa Oszczędnościowo-Kredytowa im. Eugeniusza Kwiatkowskiego
 71440008;SKOKPLPWXXX;Zachodniopomorska Spółdzielcza Kasa Oszczędnościowo-Kredytowa
 71890005;SKOKPLPWXXX;"Spółdzielcza Kasa Oszczędnościowo-Kredytowa ""Świdnik"""

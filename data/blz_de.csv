@@ -70,6 +70,7 @@ bankleitzahl;bic;name
 10110300;MACODEB1XXX;Westend Bank
 10110400;IBBBDEBBXXX;Investitionsbank Berlin
 10110600;QUBKDEBBXXX;Quirin Privatbank
+10110601;QUBKDEB2XXX;Quirin Privatbank
 10120100;WELADED1WBB;Weberbank
 10130600;ISBKDEFXXXX;Isbank Fil Berlin
 10130800;BIWBDE33XXX;flatexDEGIRO Bank
@@ -251,7 +252,7 @@ bankleitzahl;bic;name
 20120600;GOGODEH1XXX;Goyer & Göppel
 20120700;HSTBDEHHXXX;Hanseatic Bank
 20130400;GREBDEH1XXX;GRENKE BANK
-20130600;BARCDEHAXXX;BAWAG Niederlassung Deutschland
+20130600;SWBSDEHAXXX;BAWAG Niederlassung Deutschland
 20133300;SCFBDE33XXX;Openbank Deutschland
 20190003;GENODEF1HH2;Hamburger Volksbank
 20190077;GENODEF1HH2;Hamburger Volksbank (Gf GAA)
@@ -264,7 +265,7 @@ bankleitzahl;bic;name
 20220100;DNBADEHXXXX;DNB Bank ASA - Filiale Deutschland
 20220800;SXPYDEHHXXX;Banking Circle - German Branch
 20230300;OSCBDEH1XXX;Otto M. Schröder Bank
-20230600;ISBKDEFXXXX;Isbank Berlin
+20230600;ISBKDEFXXXX;Isbank Filiale Berlin
 20230800;MHSBDEHBXXX;Sutor Bank
 20310300;EIHBDEHHXXX;Europäisch-Iranische Handelsbank
 20690500;GENODEF1S11;Sparda-Bank Hamburg
@@ -512,7 +513,7 @@ bankleitzahl;bic;name
 25089220;DRESDEFFI09;Commerzbank vormals Dresdner Bank ITGK
 25090300;GENODEF1BFS;Bank für Schiffahrt (BFS) Fil d Ostfr VB Leer
 25090500;GENODEF1S09;Sparda-Bank Hannover
-25090900;GENODEF1P09;PSD Bank
+25090900;GENODEF1P09;PSD Bank -alt-
 25120510;BFSWDE33HAN;SozialBank
 25151270;NOLADE21BAH;Stadtsparkasse Barsinghausen
 25151371;NOLADE21BUF;Stadtsparkasse Burgdorf -alt-
@@ -882,8 +883,8 @@ bankleitzahl;bic;name
 30130600;ISBKDEFXDUS;Isbank Fil Düsseldorf
 30150001;WELADEDDXXX;Helaba Düsseldorf Gf Verrechnung FI-Dus
 30150200;WELADED1KSD;Kreissparkasse Düsseldorf
-30160213;GENODED1DNE;Volksbank Düsseldorf Neuss
-30160266;GENODED1DNE;Volksbank Düsseldorf Neuss (Gf GAA)
+30160213;GENODED1DNE;Volksbank Düsseldorf Neuss -alt-
+30160266;GENODED1DNE;Volksbank Düsseldorf Neuss (Gf GAA) -alt-
 30220190;HYVEDEMM414;UniCredit Bank - HypoVereinsbank
 30330800;BIWBDE33303;flatexDEGIRO Bank
 30351220;WELADED1HAA;Stadt-Sparkasse Haan
@@ -904,7 +905,7 @@ bankleitzahl;bic;name
 31050000;MGLSDE33XXX;Stadtsparkasse Mönchengladbach
 31060181;GENODED1GBM;Gladbacher Bank von 1922
 31060517;GENODED1MRB;Volksbank im Rheinland
-31062154;GENODED1KBN;Volksbank Brüggen-Nettetal
+31062154;GENODED1KBN;Volksbank Brüggen-Nettetal -alt-
 31062553;GENODED1NKR;Volksbank Schwalmtal
 31070001;DEUTDEDD310;Deutsche Bank
 31070024;DEUTDEDB310;Deutsche Bank
@@ -921,7 +922,7 @@ bankleitzahl;bic;name
 32040024;COBADEFFXXX;Commerzbank
 32050000;SPKRDE33XXX;Sparkasse Krefeld
 32051996;WELADED1STR;Sparkasse der Stadt Straelen -alt-
-32060362;GENODED1HTK;Volksbank Krefeld
+32060362;GENODED1HTK;Volksbank Düsseldorf Krefeld Neuss
 32061384;GENODED1GDL;Volksbank an der Niers
 32061414;GENODED1KMP;Volksbank Kempen-Grefrath
 32070024;DEUTDEDB320;Deutsche Bank
@@ -1075,7 +1076,7 @@ bankleitzahl;bic;name
 37069381;GENODED1IMM;VR-Bank Rur-Wurm -alt-
 37069401;GENODED1JUK;Raiffeisenbank Junkersdorf -alt-
 37069405;GENODED1KAA;Raiffeisenbank Kaarst
-37069412;GENODED1HRB;Volksbank Heinsberg
+37069412;GENODED1HRB;Volksbank im Westen
 37069427;GENODED1DHK;Volksbank Dünnwald-Holweide
 37069429;GENODED1KNL;Volksbank Köln-Nord -alt-
 37069472;GENODED1ERF;Raiffeisenbk Erftstadt -alt-
@@ -1162,7 +1163,7 @@ bankleitzahl;bic;name
 39020000;AABSDE31XXX;Aachener Bausparkasse
 39040013;COBADEFFXXX;Commerzbank
 39050000;AACSDE33XXX;Sparkasse Aachen
-39060180;GENODED1AAC;Aachener Bank
+39060180;GENODED1AAC;Aachener Bank -alt-
 39061981;GENODED1HNB;Heinsberger Volksbank -alt-
 39070020;DEUTDEDK390;Deutsche Bank
 39070024;DEUTDEDB390;Deutsche Bank
@@ -1215,9 +1216,9 @@ bankleitzahl;bic;name
 40080085;DRESDEFFI68;Commerzbank vormals Dresdner Bank, PCC DCC-ITGK 1
 40090900;GENODEF1P15;VR Bank Westfalen-Lippe -alt-
 40150001;WELADEDDXXX;Helaba Düsseldorf Gf Verrechnung FI-Münster
-40153768;WELADED1EMS;Verbundsparkasse Emsdetten Ochtrup
+40153768;WELADED1EMS;Verbundsparkasse Emsdetten Ochtrup -alt-
 40154006;WELADED1GRO;Sparkasse Gronau -alt-
-40154476;WELADED1LEN;Stadtsparkasse Lengerich
+40154476;WELADED1LEN;Stadtsparkasse Lengerich -alt-
 40154530;WELADE3WXXX;Sparkasse Westmünsterland
 40154702;WELADED1STL;Stadtsparkasse Stadtlohn -alt-
 40160050;GENODEM1MSC;Vereinigte Volksbank Münster -alt-
@@ -1232,7 +1233,7 @@ bankleitzahl;bic;name
 40166439;GENODEM1LLE;Volksbank Lengerich/Lotte -alt-
 40166800;GENODEM1BUL;Volksbank Buldern -alt-
 40340030;COBADEFFXXX;Commerzbank
-40350005;WELADED1RHN;Stadtsparkasse Rheine
+40350005;WELADED1RHN;Stadtsparkasse Rheine -alt-
 40351060;WELADED1STF;Kreissparkasse Steinfurt
 40351220;WELADED1IBB;Sparkasse Steinfurt -alt-
 40361627;GENODEM1WKP;Volksbank Westerkappeln-Saerbeck -alt-
@@ -1655,7 +1656,7 @@ bankleitzahl;bic;name
 50083838;DRESDEFFMBP;Commerzbank vormals Dresdner Bank in Frankfurt MBP
 50089400;DRESDEFFI01;Commerzbank vormals Dresdner Bank ITGK
 50090500;GENODEF1S12;Sparda-Bank Hessen
-50090900;GENODEF1P06;PSD Bank Hessen-Thüringen
+50090900;GENODEF1P06;PSD Bank Hessen-Thüringen -alt-
 50092100;GENODE51BH2;Freikirchen.Bank
 50092200;GENODE51KEL;Volksbank Main-Taunus -alt-
 50092900;GENODE51USI;Volksbank Usinger Land Ndl d Frankfurter VB
@@ -1701,7 +1702,7 @@ bankleitzahl;bic;name
 50220900;HAUKDEFFXXX;ABN AMRO Bank, Frankfurt Branch
 50228899;EFIBDEFFXXX;FIB Frankfurt International Bank
 50230000;ABCADEFFXXX;Arab Banking Corporation Zweigniederlassung Frankfurt
-50230600;ISBKDEFXXXX;Isbank
+50230600;ISBKDEFXXXX;Isbank Filiale Frankfurt
 50230700;METZDEFFXXX;Metzler, B. - seel Sohn & Co
 50230800;PLFGDE5AXXX;Ikano Bank
 50230888;PLFGDE5AIKB;Ikano Bank
@@ -1740,7 +1741,7 @@ bankleitzahl;bic;name
 50640015;COBADEFFXXX;Commerzbank
 50650023;HELADEF1HAN;SPARKASSE HANAU
 50652124;HELADEF1SLS;Sparkasse Langen-Seligenstadt
-50661639;GENODEF1LSR;VR Bank Main-Kinzig-Büdingen
+50661639;GENODEF1LSR;VR RegionalBank
 50661816;GENODE51NIH;Volksbank Heldenbergen Ndl d Frankfurter VB
 50662299;GENODEF1BKO;Raiffeisenbank Bruchköbel -alt-
 50662669;RBMFDEF1XXX;Raiffeisenbank Maintal Ndl d Frankfurter VB
@@ -1807,7 +1808,7 @@ bankleitzahl;bic;name
 51080086;DRESDEFFJ17;Commerzbank vormals Dresdner Bank, PCC DCC-ITGK2
 51089410;DRESDEFFI20;Commerzbank vormals Dresdner Bank ITGK
 51090000;WIBADE5WXXX;Wiesbadener Volksbank
-51091500;GENODE51RGG;Rheingauer Volksbank
+51091500;GENODE51RGG;Rheingauer Volksbank -alt-
 51091501;GENODE51RGG;Rheingauer Volksbank (Gf GAA)
 51140029;COBADEFFXXX;Commerzbank
 51150018;HELADEF1LIM;Kreissparkasse Limburg
@@ -1925,7 +1926,7 @@ bankleitzahl;bic;name
 53040012;COBADEFFXXX;Commerzbank
 53050180;HELADEF1FDS;Sparkasse Fulda
 53051396;HELADEF1SLU;Kreissparkasse Schlüchtern
-53060180;GENODE51FUL;VR Bank Fulda
+53060180;GENODE51FUL;VR Bank Fulda -alt-
 53061230;GENODEF1HUE;VR-Bank NordRhön
 53061313;GENODE51SLU;VR Bank Schlüchtern-Birstein -alt-
 53062035;GENODEF1GLU;Raiffeisenbank im Fuldaer Land
@@ -2076,7 +2077,7 @@ bankleitzahl;bic;name
 57051001;MALADE51BMB;Kreissparkasse Westerwald -alt-
 57051870;MALADE51COC;Kreissparkasse Cochem-Zell -alt-
 57060000;GENODEDD570;DZ BANK
-57062675;GENODE51NWA;Raiffeisenbank
+57062675;GENODE51NWA;Raiffeisenbank -alt-
 57064221;GENODED1MKA;Volksbank Mülheim-Kärlich -alt-
 57069067;GENODED1LUH;Raiffeisenbank Lutzerather Höhe -alt-
 57069081;GENODED1MOK;Raiffeisenbank Moselkrampen -alt-
@@ -2096,7 +2097,7 @@ bankleitzahl;bic;name
 57090010;GENODE51KOB;Volksbank Koblenz Mittelrhein GAA -alt-
 57090900;GENODEF1P12;PSD Bank Koblenz -alt-
 57091000;GENODE51MON;Volksbank Montabaur-Höhr-Grenzhausen -alt-
-57092800;GENODE51DIE;Volksbank Rhein-Lahn-Limburg
+57092800;GENODE51DIE;Volksbank Rheingau-Lahn-Limburg
 57263015;GENODE51ARZ;Raiffeisenbank Unterwesterwald -alt-
 57351030;MALADE51AKI;Sparkasse Westerwald-Sieg
 57361476;GENODED1GBS;Volksbank Gebhardshain
@@ -2122,7 +2123,7 @@ bankleitzahl;bic;name
 58560103;GENODED1TVB;Volksbank Trier -alt-
 58560294;GENODED1PA3;Pax-Bank
 58561626;GENODED1SRB;Volksbank Saarburg -alt-
-58561771;GENODED1MLW;Raiffeisenbank Mehring-Leiwen
+58561771;GENODED1MLW;Raiffeisenbank Mehring-Leiwen -alt-
 58564788;GENODED1HWM;Volksbank Hochwald-Saarburg -alt-
 58570024;DEUTDEDB585;Deutsche Bank
 58570048;DEUTDE5M585;Deutsche Bank
@@ -2262,7 +2263,7 @@ bankleitzahl;bic;name
 60069206;GENODES1AID;Raiffeisenbank Aidlingen
 60069224;GENODES1GWS;Genossenschaftsbank Weil im Schönbuch
 60069239;GENODES1BPF;Bopfinger Bank Sechta-Ries
-60069242;GENODES1RGR;Raiffeisenbank Gruibingen
+60069242;GENODES1RGR;Raiffeisenbank Stauferland
 60069245;GENODES1RVG;Raiffeisenbank Bühlertal
 60069251;GENODES1RDI;Raiffeisenbank Donau-Iller -alt-
 60069302;GENODES1ERM;Raiffeisenbank Erlenmoos -alt-
@@ -2279,7 +2280,7 @@ bankleitzahl;bic;name
 60069419;GENODES1UHL;Uhlbacher Bank -alt-
 60069442;GENODES1RFS;Raiffeisenbank Frankenhardt-Stimpfach
 60069455;GENODES1RVS;Raiffeisenbank Vordersteinenberg -alt-
-60069457;GENODES1OTT;Raiffeisenbank Ottenbach
+60069457;GENODES1OTT;Raiffeisenbank Ottenbach -alt-
 60069462;GENODES1WBB;Winterbacher Bank
 60069463;GENODES1RKH;Raiffeisenbank Geislingen-Rosenfeld
 60069476;GENODES1DEA;Raiffeisenbank Heidenheimer Alb -alt-
@@ -2295,7 +2296,7 @@ bankleitzahl;bic;name
 60069595;GENODES1SBB;Raiffeisenbank Schrozberg-Rot am See
 60069639;GENODES1RIH;Raiffeisenbank Ingersheim -alt-
 60069669;GENODES1EHB;Erligheimer Bank -alt-
-60069673;GENODES1ABR;Abtsgmünder Bank -Raiffeisen-
+60069673;GENODES1ABR;Abtsgmünder Bank -Raiffeisen- -alt-
 60069680;GENODES1BRZ;Raiffeisenbank Bretzfeld-Neuenstein -alt-
 60069685;GENODES1RWA;Raiffeisenbank Wangen
 60069705;GENODES1SLA;Raiffeisenbank Schlat -alt-
@@ -2406,7 +2407,7 @@ bankleitzahl;bic;name
 61281007;DRESDEFF612;Commerzbank vormals Dresdner Bank
 61290120;GENODES1NUE;Volksbank Mittlerer Neckar
 61340079;COBADEFFXXX;Commerzbank
-61361722;GENODES1HEU;Raiffeisenbank Rosenstein
+61361722;GENODES1HEU;VR-Bank Rosenstein Abtsgmünd
 61361975;GENODES1RML;Raiffeisenbank Mutlangen -alt-
 61370024;DEUTDEDB613;Deutsche Bank
 61370086;DEUTDESS613;Deutsche Bank
@@ -2718,7 +2719,6 @@ bankleitzahl;bic;name
 69280035;DRESDEFF692;Commerzbank vormals Dresdner Bank
 69290000;GENODE61SIN;Volksbank Hegau -alt-
 69291000;GENODE61RAD;Volksbank -alt-
-69291099;GENODE61RAD;Volksbank Gf GA
 69362032;GENODE61MES;Volksbank Meßkirch -alt-
 69400000;MARKDEF1694;Bundesbank
 69440007;COBADEFFXXX;Commerzbank Villingen u Schwenningen
@@ -2849,7 +2849,7 @@ bankleitzahl;bic;name
 70169476;GENODEF1NBK;Raiffeisenbank -alt-
 70169509;GENODEF1PEI;Raiffeisenbank Pfaffenwinkel
 70169521;GENODEF1RIG;Raiffeisenbank Raisting -alt-
-70169524;GENODEF1RME;Bankhaus RSA
+70169524;GENODEF1RME;Bankhaus RSA -alt-
 70169530;GENODEF1RWZ;Raiffeisenbank Neumarkt-St. Veit - Reischach
 70169538;GENODEF1SWO;Raiffeisenbank St. Wolfgang-Schwindkirchen -alt-
 70169541;GENODEF1THG;Raiffeisenbank Lech-Ammersee -alt-
@@ -2875,7 +2875,7 @@ bankleitzahl;bic;name
 70220200;BHFBDEFF700;ODDO BHF
 70220300;BMWBDEMUXXX;BMW Bank
 70220900;DRESDEFFBFC;Wüstenrot Bausparkasse
-70230600;ISBKDEFXMUN;Isbank Fil München
+70230600;ISBKDEFXMUN;Isbank Filiale München
 70250150;BYLADEM1KMS;Kreissparkasse München Starnberg Ebersberg
 70320090;HYVEDEMM654;UniCredit Bank - HypoVereinsbank
 70321194;HYVEDEMM466;UniCredit Bank - HypoVereinsbank
@@ -3045,7 +3045,6 @@ bankleitzahl;bic;name
 74061564;GENODEF1NUI;Raiffeisenbank Unteres Inntal
 74061670;GENODEF1ORT;Raiffeisenbank Ortenburg-Kirchberg
 74061813;GENODEF1PFK;VR-Bank Rottal-Inn
-74061814;GENODEF1PFK;VR-Bank Rottal-Inn Gf GAA
 74062490;GENODEF1VIR;VR-Bank Vilshofen-Pocking
 74062786;GENODEF1TIE;Raiffeisenbank i Lkr Passau-Nord
 74064593;GENODEF1WSD;Raiffeisenbank
@@ -3093,9 +3092,9 @@ bankleitzahl;bic;name
 74369662;GENODEF1EBV;Raiffeisenbank Buch-Eching
 74369704;GENODEF1MKO;Raiffeisenbank Mengkofen-Loiching -alt-
 74380007;DRESDEFF743;Commerzbank vormals Dresdner Bank
-74390000;GENODEF1LH1;VR-Bank Landshut
+74390000;GENODEF1LH1;VR-Bank Landshut -alt-
 74391400;GENODEF1EGR;VR-Bank Rottal-Inn
-74392300;GENODEF1VBV;VR-Bank Isar-Vils
+74392300;GENODEF1VBV;VR-Bank Landshut-Isar-Vils
 75000000;MARKDEF1750;Bundesbank
 75020073;HYVEDEMM447;UniCredit Bank - HypoVereinsbank
 75021174;HYVEDEMM804;UniCredit Bank - HypoVereinsbank
@@ -3134,8 +3133,8 @@ bankleitzahl;bic;name
 75290000;GENODEF1AMV;VR Bank Amberg-Sulzbach
 75320075;HYVEDEMM454;UniCredit Bank - HypoVereinsbank
 75340090;COBADEFFXXX;Commerzbank
-75350000;BYLADEM1WEN;Sparkasse Oberpfalz Nord
-75351960;BYLADEM1ESB;Vereinigte Sparkassen Eschenbach i d Opf
+75350000;BYLADEM1WEN;Sparkasse Nördliche Oberpfalz
+75351960;BYLADEM1ESB;Vereinigte Sparkassen Eschenbach i d Opf -alt-
 75360011;GENODEF1WEO;Raiffeisenbank Weiden -alt-
 75362039;GENODEF1FLS;Raiffeisenbank Floß
 75363189;GENODEF1NEW;Raiffeisenbank Neustadt-Vohenstrauß -alt-
@@ -3146,7 +3145,7 @@ bankleitzahl;bic;name
 76020099;HYVEDEMMCAR;UniCredit Bank - HypoVereinsbank Prepaid Card
 76026000;NORSDE71XXX;norisbank
 76030080;CSDBDE71XXX;BNP Paribas Niederlassung Deutschland
-76030600;ISBKDEFXNUR;Isbank Fil Nürnberg
+76030600;ISBKDEFXNUR;Isbank Filiale Nürnberg
 76030800;BIWBDE33760;flatexDEGIRO Bank
 76032000;TEAMDE71XXX;TeamBank Nürnberg
 76032001;TEAMDE71TAT;TeamBank Nürnberg GF Austria
@@ -3160,11 +3159,11 @@ bankleitzahl;bic;name
 76052080;BYLADEM1NMA;Sparkasse Neumarkt i d OPf-Parsberg
 76060000;GENODEFF760;DZ BANK
 76060618;GENODEF1N02;Volksbank Raiffeisenbank -alt-
-76061025;GENODEF1LAU;Raiffeisen Spar+Kreditbank Lauf a d Pegnitz
+76061025;GENODEF1LAU;Raiffeisen Spar+Kreditbank Lauf a d Pegnitz -alt-
 76061482;GENODEF1HSB;Raiffeisenbank im Nürnberger Land
 76069369;GENODEF1AUO;Raiffeisenbank Auerbach-Freihung
 76069372;GENODEF1WDS;Raiffeisenbank Bad Windsheim
-76069378;GENODEF1BEH;Raiffeisenbank
+76069378;GENODEF1BEH;Raiffeisenbank Bechhofen
 76069404;GENODEF1DSB;Raiffeisenbank Uehlfeld-Dachsbach
 76069409;GENODEF1DIH;Raiffeisenbank Dietenhofen -alt-
 76069410;GENODEF1DIM;Raiffeisenbank Dietersheim und Umgebung
@@ -3301,7 +3300,7 @@ bankleitzahl;bic;name
 79353090;BYLADEM1NES;Sparkasse Bad Neustadt a d Saale
 79362081;GENODEF1GZH;VR-MainBank
 79363016;GENODEF1NDT;Volksbank Raiffeisenbank Rhön-Grabfeld -alt-
-79363151;GENODEF1HAS;Raiffeisen-Volksbank Haßberge
+79363151;GENODEF1HAS;Raiffeisen-Volksbank Haßberge -alt-
 79364069;GENODEF1FWH;Raiffeisenbank Frankenwinheim und Umgebung -alt-
 79380051;DRESDEFF793;Commerzbank vormals Dresdner Bank
 79520070;HYVEDEMM407;UniCredit Bank - HypoVereinsbank
@@ -3492,7 +3491,7 @@ bankleitzahl;bic;name
 87055000;WELADED1ZWI;Sparkasse Zwickau
 87058000;WELADED1PLX;Sparkasse Vogtland
 87069075;GENODEF1MBG;Volksbank Mittleres Erzgebirge
-87069077;GENODEF1BST;Vereinigte Raiffeisenbank Burgstädt
+87069077;GENODEF1BST;Vereinigte Raiffeisenbank Burgstädt -alt-
 87070000;DEUTDE8CXXX;Deutsche Bank
 87070024;DEUTDEDBCHE;Deutsche Bank
 87070406;DEUTDE8CP36;Postbank/DSL Ndl der Deutsche Bank

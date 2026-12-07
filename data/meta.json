@@ -3,10 +3,10 @@
     "blz_de": {
       "bezeichnung": "Bundesbank Bankleitzahlen",
       "datei": "blz_de.csv",
-      "quelle": "https://www.bundesbank.de/resource/blob/926192/2feadedd079726ffbe1eedaf6c74ff76/472B63F073F071307366337C94F8C870/blz-aktuell-csv-data.csv",
-      "eintraege": 3505,
-      "sha256": "30d22d90bb55bc8696a507ae2b747bc4995792a352eabef358cc34ed82c97803",
-      "geaendert_am": "2026-11-25T08:04:45+00:00"
+      "quelle": "https://www.bundesbank.de/resource/blob/926192/f59abcdcf30c13019223134473b74fe8/472B63F073F071307366337C94F8C870/blz-aktuell-csv-data.csv",
+      "eintraege": 3504,
+      "sha256": "146e2bb3426b135b0de11f91ddd993402d0d8d59b515ea39534081965628a1bc",
+      "geaendert_am": "2026-12-07T17:18:15+00:00"
     },
     "blz_pl": {
       "bezeichnung": "NBP Numery rozliczeniowe",
@@ -33,5 +33,5 @@
       "geaendert_am": "2026-11-25T08:09:21+00:00"
     }
   },
-  "zuletzt_geaendert": "2026-12-05T14:32:39+00:00"
+  "zuletzt_geaendert": "2026-12-07T17:18:15+00:00"
 }

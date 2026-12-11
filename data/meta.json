@@ -19,19 +19,19 @@
     "sdd_core": {
       "bezeichnung": "EPC-Register SDD Core",
       "datei": "sdd_core.csv",
-      "quelle": "https://www.europeanpaymentscouncil.eu/sites/default/files/participants_export/sdd_core/sdd_core.csv?v=1794609054",
-      "eintraege": 2730,
-      "sha256": "4f5be45bce08e7ff102ff30190671aaeb2821883943b3d1db03f954c75ebe0b2",
-      "geaendert_am": "2026-11-25T08:09:21+00:00"
+      "quelle": "https://www.europeanpaymentscouncil.eu/sites/default/files/participants_export/sdd_core/sdd_core.csv?v=1796996850",
+      "eintraege": 2729,
+      "sha256": "1c9754966efa1b16dd220f04230564463c3528ebc98f6664e8714bb4601c8e0d",
+      "geaendert_am": "2026-12-11T22:09:50+00:00"
     },
     "sdd_b2b": {
       "bezeichnung": "EPC-Register SDD B2B",
       "datei": "sdd_b2b.csv",
-      "quelle": "https://www.europeanpaymentscouncil.eu/sites/default/files/participants_export/sdd_b2b/sdd_b2b.csv?v=1794609032",
-      "eintraege": 2286,
-      "sha256": "d4475346ba3c4c2495012eac43f22467a428e5a9cbec4668106e2fb12f3f500c",
-      "geaendert_am": "2026-11-25T08:09:21+00:00"
+      "quelle": "https://www.europeanpaymentscouncil.eu/sites/default/files/participants_export/sdd_b2b/sdd_b2b.csv?v=1796996850",
+      "eintraege": 2285,
+      "sha256": "098aeb209b786b98678eb25132b0dc785aa58426dce6245bf70688c2a4660f4d",
+      "geaendert_am": "2026-12-11T22:09:50+00:00"
     }
   },
-  "zuletzt_geaendert": "2026-12-07T17:18:15+00:00"
+  "zuletzt_geaendert": "2026-12-11T22:09:50+00:00"
 }
